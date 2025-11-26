@@ -63,26 +63,20 @@ Response Example (200)
 **How to Run Project Locally**
 
 Clone the Repository
-git clone 
+git clone https://github.com/Jawad-mr/receipe-api.git
 cd recipe-api
-
 Install Dependencies
 npm install
-
 Create a .env file
 PORT=3000
-
 Start the Server
 npm run dev
 
 **Challenges Faced (Sample)**
 
 Render required correct PORT configuration using process.env.PORT.
-
 JSON file path had to be relative (./data/recipes.json).
-
 Initial deployment failed due to typos (e.g., variable name mismatches).
-
 Delay in response on free Render tier due to cold start.
 
 **Author:**
